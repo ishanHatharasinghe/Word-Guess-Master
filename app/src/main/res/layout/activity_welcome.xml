@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="@drawable/gradient_background">
+
+    <!-- Game Logo/Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Word Guess"
+        android:textSize="48sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_text"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MASTER"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="@color/accent_color"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.3"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Welcome Message -->
+    <TextView
+        android:id="@+id/tvWelcomeMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to Word Guess Master!"
+        android:textSize="20sp"
+        android:textColor="@color/secondary_text"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- High Score Display -->
+    <TextView
+        android:id="@+id/tvHighScore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your High Score: 0"
+        android:textSize="18sp"
+        android:textColor="@color/score_text"
+        android:textStyle="bold"
+        android:visibility="gone"
+        android:layout_marginBottom="48dp" />
+
+    <!-- Start Game Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnStartGame"
+        android:layout_width="280dp"
+        android:layout_height="60dp"
+        android:text="Start Game"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:cornerRadius="30dp"
+        app:backgroundTint="@color/primary_button"
+        android:textColor="@android:color/white"
+        app:icon="@drawable/ic_play"
+        app:iconSize="28dp"
+        app:iconGravity="textStart"
+        android:layout_marginBottom="16dp" />
+
+    <!-- View Leaderboard Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnViewLeaderboard"
+        android:layout_width="280dp"
+        android:layout_height="60dp"
+        android:text="View Leaderboard"
+        android:textSize="18sp"
+        app:cornerRadius="30dp"
+        app:backgroundTint="@color/leaderboard_button"
+        android:textColor="@android:color/white"
+        app:icon="@drawable/ic_leaderboard"
+        app:iconSize="24dp"
+        app:iconGravity="textStart"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Game Description -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="@color/card_background">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="How to Play:"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_text"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Guess the hidden word\n• Use hints when stuck\n• Earn points for correct guesses\n• Beat your high score!"
+                android:textSize="14sp"
+                android:textColor="@color/secondary_text"
+                android:lineSpacingMultiplier="1.2" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>
